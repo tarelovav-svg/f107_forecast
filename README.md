@@ -1,6 +1,6 @@
 # f107_forecast
 долгосрочный прогноз F10.7: разложение ряда на компоненты (STL или EMD), отдельная модель LSTM + multi-head attention на каждую компоненту, сборка прогноза суммированием
-Индексв для анализа и прогноза параметра F10.7 взяты с сайта
+Индекса для анализа и прогноза параметра F10.7 взяты с сайта
 World Data Center	Emblem of the WDC for STP for Solar-Terrestrial Physics Moscow, Russia http://www.wdcb.ru/stp/data/solar.act/sunspot/SILSO/ver2/SN_d/SN_d_tot_V2.0.txt
 Link to the source: National Centers for Environmental Information, NOAA U.S.Department of Commerce
 Структура проекта:
