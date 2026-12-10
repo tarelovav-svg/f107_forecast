@@ -40,13 +40,6 @@ python -m src.evaluate
 
 ![Оценка качества модели прогноза индекса F10.7](checkpoints/evaluation.csv)  
 
-```csv
-,RMSE,MAE,R,SS_persist,SS_clim
-6,20.77,18.88,0.069,-0.298,0.279
-12,22.25,19.51,0.305,-0.070,0.235
-24,26.12,22.40,0.450,0.135,0.173
-60,32.86,27.14,0.758,0.409,0.124
-```
 #![Оценка модели](assets/evaluation_plot.png)
 
 [Метрики](checkpoints/evaluation.csv)
