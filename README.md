@@ -16,7 +16,7 @@ f107_forecast/
 │   ├── model.py                # LSTM + MultiheadAttention  
 │   ├── train.py                # обучение по компонентам  
 │   ├── predict.py              # сборка долгосрочного прогноза  
-│   └── plot_forecast.py        # графическое отображение прогноза  
+│   ├── plot_forecast.py        # графическое отображение прогноза  
 │   └── evaluate.py             # оценка модели  
 └── checkpoints/                # веса моделей появятся тут  
 
