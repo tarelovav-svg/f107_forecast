@@ -49,4 +49,4 @@ python -m src.evaluate
 ```
 #![Оценка модели](assets/evaluation_plot.png)
 
-[Метрики](evaluation.csv)
+[Метрики](checkpoints/evaluation.csv)
