@@ -32,4 +32,10 @@ python -m src.predict      # собирает прогноз и пишет CSV
 python -m src.plot_forecast  
 python -m src.evaluate  
 
+Графическое отображение прогноза индекса F10.7  
+
 ![Графическое отображение прогноза индекса F10.7](checkpoints/forecast.png)  
+
+Оценка качества модели прогноза индекса F10.7  
+
+![Оценка качества модели прогноза индекса F10.7](checkpoints/evaluation.csv)  
