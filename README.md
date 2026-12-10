@@ -38,6 +38,3 @@ python -m src.evaluate
 
 ![Оценка качества модели прогноза индекса F10.7](checkpoints/evaluation.csv)  
 
-#![Оценка модели](assets/evaluation_plot.png)
-
-[Метрики](checkpoints/evaluation.csv)
