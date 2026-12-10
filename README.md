@@ -38,5 +38,5 @@ python -m src.evaluate
 
 ![Оценка качества модели прогноза индекса F10.7](checkpoints/evaluation.csv)  
 
-<img width="2233" height="695" alt="image" src="https://github.com/user-attachments/assets/583a4f57-3442-4fa4-87c6-965480bb595b" />
+![Оценка модели](evaluation_plot.png)  
 
