@@ -22,7 +22,8 @@ f107_forecast/
 │   ├── train.py                # обучение по компонентам  
 │   ├── predict.py              # сборка долгосрочного прогноза  
 │   ├── plot_forecast.py        # графическое отображение прогноза  
-│   └── evaluate.py             # оценка модели  
+│   ├── evaluate.py             # оценка модели  
+│   └── plot_evaluate.py        # графическое отображение оценки модели 
 └── checkpoints/                # веса моделей появятся тут  
 
 
@@ -30,10 +31,11 @@ f107_forecast/
 Запуск  
 bash  
 pip install -r requirements.txt  
-python -m src.train        # обучает модель на каждую компоненту  
-python -m src.predict      # собирает прогноз и пишет CSV  
-python -m src.plot_forecast  
-python -m src.evaluate  
+python -m src.train          # обучает модель на каждую компоненту  
+python -m src.predict        # собирает прогноз и пишет CSV  
+python -m src.plot_forecast  # печатает графическое отображение прогноза  
+python -m src.evaluate       # выпоняется оценка модели  
+python -m src.plot_evaluate  # печатает графическое отображение оценки модели  
 
 Важные моменты данной схемы  
     • Компоненты суммируются обратно в исходный ряд — это ключевое свойство и STL, и EMD, поэтому сборка прогноза тривиальна.  
